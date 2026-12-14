@@ -1,0 +1,710 @@
+{
+ "zdroj": "Open Food Facts (ODbL), USDA (CC0), Ciqual (Licence Ouverte), Livsmedelsverket (CC BY 4.0), Matvaretabellen (NLOD), Schweizer Nährwertdatenbank (opendata.swiss), CoFID (OGL), Canadian Nutrient File (OGL–Canada), Fineli © THL (CC BY 4.0), Frida © DTU Food (CC BY 4.0)",
+ "licence": "viz zdroje",
+ "staty": {
+  "at": {
+   "jmeno": "Rakousko",
+   "n": 21629,
+   "dily": [
+    {
+     "f": "off-at-1.json.gz",
+     "kb": 1053
+    }
+   ],
+   "bez": {
+    "n": 4810,
+    "dily": [
+     {
+      "f": "bez-at-1.json.gz",
+      "kb": 97
+     }
+    ]
+   }
+  },
+  "be": {
+   "jmeno": "Belgie",
+   "n": 81082,
+   "dily": [
+    {
+     "f": "off-be-1.json.gz",
+     "kb": 3703
+    }
+   ],
+   "bez": {
+    "n": 20370,
+    "dily": [
+     {
+      "f": "bez-be-1.json.gz",
+      "kb": 356
+     }
+    ]
+   }
+  },
+  "bg": {
+   "jmeno": "Bulharsko",
+   "n": 12166,
+   "dily": [
+    {
+     "f": "off-bg-1.json.gz",
+     "kb": 634
+    }
+   ],
+   "bez": {
+    "n": 5445,
+    "dily": [
+     {
+      "f": "bez-bg-1.json.gz",
+      "kb": 102
+     }
+    ]
+   }
+  },
+  "ca": {
+   "jmeno": "Kanada",
+   "n": 5639,
+   "dily": [
+    {
+     "f": "off-ca-1.json.gz",
+     "kb": 148
+    }
+   ]
+  },
+  "ch": {
+   "jmeno": "Švýcarsko",
+   "n": 89653,
+   "dily": [
+    {
+     "f": "off-ch-1.json.gz",
+     "kb": 4079
+    }
+   ],
+   "bez": {
+    "n": 21069,
+    "dily": [
+     {
+      "f": "bez-ch-1.json.gz",
+      "kb": 392
+     }
+    ]
+   }
+  },
+  "cy": {
+   "jmeno": "Kypr",
+   "n": 2439,
+   "dily": [
+    {
+     "f": "off-cy-1.json.gz",
+     "kb": 117
+    }
+   ],
+   "bez": {
+    "n": 759,
+    "dily": [
+     {
+      "f": "bez-cy-1.json.gz",
+      "kb": 15
+     }
+    ]
+   }
+  },
+  "cz": {
+   "jmeno": "Česko",
+   "n": 16196,
+   "dily": [
+    {
+     "f": "off-cz-1.json.gz",
+     "kb": 770
+    }
+   ],
+   "bez": {
+    "n": 3951,
+    "dily": [
+     {
+      "f": "bez-cz-1.json.gz",
+      "kb": 77
+     }
+    ]
+   }
+  },
+  "de": {
+   "jmeno": "Německo",
+   "n": 257921,
+   "dily": [
+    {
+     "f": "off-de-1.json.gz",
+     "kb": 6870
+    },
+    {
+     "f": "off-de-2.json.gz",
+     "kb": 5753
+    },
+    {
+     "f": "off-de-3.json.gz",
+     "kb": 831
+    }
+   ],
+   "bez": {
+    "n": 194427,
+    "dily": [
+     {
+      "f": "bez-de-1.json.gz",
+      "kb": 3676
+     }
+    ]
+   }
+  },
+  "dk": {
+   "jmeno": "Dánsko",
+   "n": 23044,
+   "dily": [
+    {
+     "f": "off-dk-1.json.gz",
+     "kb": 941
+    }
+   ],
+   "bez": {
+    "n": 3076,
+    "dily": [
+     {
+      "f": "bez-dk-1.json.gz",
+      "kb": 59
+     }
+    ]
+   }
+  },
+  "ee": {
+   "jmeno": "Estonsko",
+   "n": 6700,
+   "dily": [
+    {
+     "f": "off-ee-1.json.gz",
+     "kb": 267
+    }
+   ],
+   "bez": {
+    "n": 485,
+    "dily": [
+     {
+      "f": "bez-ee-1.json.gz",
+      "kb": 10
+     }
+    ]
+   }
+  },
+  "es": {
+   "jmeno": "Španělsko",
+   "n": 249945,
+   "dily": [
+    {
+     "f": "off-es-1.json.gz",
+     "kb": 5669
+    },
+    {
+     "f": "off-es-2.json.gz",
+     "kb": 4068
+    },
+    {
+     "f": "off-es-3.json.gz",
+     "kb": 349
+    }
+   ],
+   "bez": {
+    "n": 96996,
+    "dily": [
+     {
+      "f": "bez-es-1.json.gz",
+      "kb": 1683
+     }
+    ]
+   }
+  },
+  "fi": {
+   "jmeno": "Finsko",
+   "n": 24662,
+   "dily": [
+    {
+     "f": "off-fi-1.json.gz",
+     "kb": 1017
+    }
+   ],
+   "bez": {
+    "n": 1940,
+    "dily": [
+     {
+      "f": "bez-fi-1.json.gz",
+      "kb": 40
+     }
+    ]
+   }
+  },
+  "fr": {
+   "jmeno": "Francie",
+   "n": 876062,
+   "dily": [
+    {
+     "f": "off-fr-1.json.gz",
+     "kb": 7363
+    },
+    {
+     "f": "off-fr-2.json.gz",
+     "kb": 6146
+    },
+    {
+     "f": "off-fr-3.json.gz",
+     "kb": 5693
+    },
+    {
+     "f": "off-fr-4.json.gz",
+     "kb": 5545
+    },
+    {
+     "f": "off-fr-5.json.gz",
+     "kb": 4927
+    },
+    {
+     "f": "off-fr-6.json.gz",
+     "kb": 4718
+    },
+    {
+     "f": "off-fr-7.json.gz",
+     "kb": 4708
+    },
+    {
+     "f": "off-fr-8.json.gz",
+     "kb": 1259
+    }
+   ],
+   "bez": {
+    "n": 306578,
+    "dily": [
+     {
+      "f": "bez-fr-1.json.gz",
+      "kb": 5639
+     },
+     {
+      "f": "bez-fr-2.json.gz",
+      "kb": 119
+     }
+    ]
+   }
+  },
+  "gb": {
+   "jmeno": "Velká Británie",
+   "n": 161342,
+   "dily": [
+    {
+     "f": "off-gb-1.json.gz",
+     "kb": 6124
+    },
+    {
+     "f": "off-gb-2.json.gz",
+     "kb": 1808
+    }
+   ],
+   "bez": {
+    "n": 40853,
+    "dily": [
+     {
+      "f": "bez-gb-1.json.gz",
+      "kb": 799
+     }
+    ]
+   }
+  },
+  "gr": {
+   "jmeno": "Řecko",
+   "n": 10209,
+   "dily": [
+    {
+     "f": "off-gr-1.json.gz",
+     "kb": 487
+    }
+   ],
+   "bez": {
+    "n": 3369,
+    "dily": [
+     {
+      "f": "bez-gr-1.json.gz",
+      "kb": 66
+     }
+    ]
+   }
+  },
+  "hr": {
+   "jmeno": "Chorvatsko",
+   "n": 6499,
+   "dily": [
+    {
+     "f": "off-hr-1.json.gz",
+     "kb": 302
+    }
+   ],
+   "bez": {
+    "n": 2006,
+    "dily": [
+     {
+      "f": "bez-hr-1.json.gz",
+      "kb": 36
+     }
+    ]
+   }
+  },
+  "hu": {
+   "jmeno": "Maďarsko",
+   "n": 9720,
+   "dily": [
+    {
+     "f": "off-hu-1.json.gz",
+     "kb": 441
+    }
+   ],
+   "bez": {
+    "n": 1858,
+    "dily": [
+     {
+      "f": "bez-hu-1.json.gz",
+      "kb": 39
+     }
+    ]
+   }
+  },
+  "ie": {
+   "jmeno": "Irsko",
+   "n": 59682,
+   "dily": [
+    {
+     "f": "off-ie-1.json.gz",
+     "kb": 2590
+    }
+   ],
+   "bez": {
+    "n": 16194,
+    "dily": [
+     {
+      "f": "bez-ie-1.json.gz",
+      "kb": 317
+     }
+    ]
+   }
+  },
+  "it": {
+   "jmeno": "Itálie",
+   "n": 215621,
+   "dily": [
+    {
+     "f": "off-it-1.json.gz",
+     "kb": 5272
+    },
+    {
+     "f": "off-it-2.json.gz",
+     "kb": 3568
+    }
+   ],
+   "bez": {
+    "n": 57403,
+    "dily": [
+     {
+      "f": "bez-it-1.json.gz",
+      "kb": 981
+     }
+    ]
+   }
+  },
+  "lt": {
+   "jmeno": "Litva",
+   "n": 8373,
+   "dily": [
+    {
+     "f": "off-lt-1.json.gz",
+     "kb": 362
+    }
+   ],
+   "bez": {
+    "n": 3079,
+    "dily": [
+     {
+      "f": "bez-lt-1.json.gz",
+      "kb": 51
+     }
+    ]
+   }
+  },
+  "lu": {
+   "jmeno": "Lucembursko",
+   "n": 9240,
+   "dily": [
+    {
+     "f": "off-lu-1.json.gz",
+     "kb": 406
+    }
+   ],
+   "bez": {
+    "n": 1765,
+    "dily": [
+     {
+      "f": "bez-lu-1.json.gz",
+      "kb": 33
+     }
+    ]
+   }
+  },
+  "lv": {
+   "jmeno": "Lotyšsko",
+   "n": 4861,
+   "dily": [
+    {
+     "f": "off-lv-1.json.gz",
+     "kb": 210
+    }
+   ],
+   "bez": {
+    "n": 1065,
+    "dily": [
+     {
+      "f": "bez-lv-1.json.gz",
+      "kb": 21
+     }
+    ]
+   }
+  },
+  "mt": {
+   "jmeno": "Malta",
+   "n": 1452,
+   "dily": [
+    {
+     "f": "off-mt-1.json.gz",
+     "kb": 63
+    }
+   ],
+   "bez": {
+    "n": 991,
+    "dily": [
+     {
+      "f": "bez-mt-1.json.gz",
+      "kb": 16
+     }
+    ]
+   }
+  },
+  "nl": {
+   "jmeno": "Nizozemsko",
+   "n": 66338,
+   "dily": [
+    {
+     "f": "off-nl-1.json.gz",
+     "kb": 3233
+    }
+   ],
+   "bez": {
+    "n": 53439,
+    "dily": [
+     {
+      "f": "bez-nl-1.json.gz",
+      "kb": 843
+     }
+    ]
+   }
+  },
+  "no": {
+   "jmeno": "Norsko",
+   "n": 24482,
+   "dily": [
+    {
+     "f": "off-no-1.json.gz",
+     "kb": 1070
+    }
+   ],
+   "bez": {
+    "n": 8206,
+    "dily": [
+     {
+      "f": "bez-no-1.json.gz",
+      "kb": 181
+     }
+    ]
+   }
+  },
+  "pl": {
+   "jmeno": "Polsko",
+   "n": 26518,
+   "dily": [
+    {
+     "f": "off-pl-1.json.gz",
+     "kb": 1346
+    }
+   ],
+   "bez": {
+    "n": 10836,
+    "dily": [
+     {
+      "f": "bez-pl-1.json.gz",
+      "kb": 194
+     }
+    ]
+   }
+  },
+  "pt": {
+   "jmeno": "Portugalsko",
+   "n": 16846,
+   "dily": [
+    {
+     "f": "off-pt-1.json.gz",
+     "kb": 819
+    }
+   ],
+   "bez": {
+    "n": 6200,
+    "dily": [
+     {
+      "f": "bez-pt-1.json.gz",
+      "kb": 108
+     }
+    ]
+   }
+  },
+  "ro": {
+   "jmeno": "Rumunsko",
+   "n": 13605,
+   "dily": [
+    {
+     "f": "off-ro-1.json.gz",
+     "kb": 654
+    }
+   ],
+   "bez": {
+    "n": 32640,
+    "dily": [
+     {
+      "f": "bez-ro-1.json.gz",
+      "kb": 395
+     }
+    ]
+   }
+  },
+  "se": {
+   "jmeno": "Švédsko",
+   "n": 29656,
+   "dily": [
+    {
+     "f": "off-se-1.json.gz",
+     "kb": 1252
+    }
+   ],
+   "bez": {
+    "n": 3148,
+    "dily": [
+     {
+      "f": "bez-se-1.json.gz",
+      "kb": 62
+     }
+    ]
+   }
+  },
+  "si": {
+   "jmeno": "Slovinsko",
+   "n": 4167,
+   "dily": [
+    {
+     "f": "off-si-1.json.gz",
+     "kb": 181
+    }
+   ],
+   "bez": {
+    "n": 635,
+    "dily": [
+     {
+      "f": "bez-si-1.json.gz",
+      "kb": 12
+     }
+    ]
+   }
+  },
+  "sk": {
+   "jmeno": "Slovensko",
+   "n": 5693,
+   "dily": [
+    {
+     "f": "off-sk-1.json.gz",
+     "kb": 258
+    }
+   ],
+   "bez": {
+    "n": 3534,
+    "dily": [
+     {
+      "f": "bez-sk-1.json.gz",
+      "kb": 64
+     }
+    ]
+   }
+  },
+  "svet": {
+   "jmeno": "Ostatní svět (mimo Evropu)",
+   "n": 1123612,
+   "dily": [
+    {
+     "f": "off-svet-1.json.gz",
+     "kb": 7031
+    },
+    {
+     "f": "off-svet-2.json.gz",
+     "kb": 6522
+    },
+    {
+     "f": "off-svet-3.json.gz",
+     "kb": 5372
+    },
+    {
+     "f": "off-svet-4.json.gz",
+     "kb": 5873
+    },
+    {
+     "f": "off-svet-5.json.gz",
+     "kb": 5051
+    },
+    {
+     "f": "off-svet-6.json.gz",
+     "kb": 5330
+    },
+    {
+     "f": "off-svet-7.json.gz",
+     "kb": 5619
+    },
+    {
+     "f": "off-svet-8.json.gz",
+     "kb": 6344
+    },
+    {
+     "f": "off-svet-9.json.gz",
+     "kb": 6471
+    },
+    {
+     "f": "off-svet-10.json.gz",
+     "kb": 2410
+    }
+   ]
+  },
+  "us": {
+   "jmeno": "USA (USDA – značkové výrobky)",
+   "n": 446517,
+   "dily": [
+    {
+     "f": "off-us-1.json.gz",
+     "kb": 4217
+    },
+    {
+     "f": "off-us-2.json.gz",
+     "kb": 3926
+    },
+    {
+     "f": "off-us-3.json.gz",
+     "kb": 4575
+    },
+    {
+     "f": "off-us-4.json.gz",
+     "kb": 3209
+    }
+   ]
+  }
+ }
+}
